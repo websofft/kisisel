@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fahrettin — Yazılım Geliştirici. Modern, sade ve hızlı kişisel web sitesi." />
+  <title>Fahrettin — Kişisel Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-text">fahrettin<span class="brand-accent">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#about">Hakkımda</a>
+        <a href="#skills">Yetenekler</a>
+        <a href="#projects">Projeler</a>
+        <a href="#contact">İletişim</a>
+      </nav>
+      <a href="#contact" class="btn btn-primary nav-cta">İletişime Geç</a>
+      <button class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">
+          <span class="pulse"></span>
+          Yeni projelere açığım
+        </div>
+        <h1 class="hero-title">
+          Merhaba, ben <span class="grad">Fahrettin</span>.<br />
+          Modern web deneyimleri <span class="underline">tasarlıyor</span> ve <span class="underline">geliştiriyorum</span>.
+        </h1>
+        <p class="hero-sub">
+          Hız, sadelik ve detaylara önem veren bir yazılım geliştiriciyim.
+          Fikirleri performanslı, erişilebilir ve şık ürünlere dönüştürürüm.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Projeleri Gör</a>
+          <a href="#contact" class="btn btn-ghost">Bana Ulaş →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Yıl Deneyim</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Tamamlanan Proje</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-target="20">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Mutlu Müşteri</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <span class="eyebrow">Hakkımda</span>
+          <h2 class="section-title">Kod yazmayı, problem çözmeyi ve <span class="grad">öğrenmeyi</span> seviyorum.</h2>
+          <p class="lead">
+            Uşak Üniversitesi'nde okuyorum ve yıllardır web teknolojileriyle uğraşıyorum.
+            Frontend tarafında modern arayüzler kurarken, backend tarafında ölçeklenebilir
+            servisler tasarlıyorum. Tasarımı koddan ayırmadan, ürün odaklı çalışmayı seviyorum.
+          </p>
+          <ul class="check-list">
+            <li>Temiz, sürdürülebilir ve test edilebilir kod</li>
+            <li>Erişilebilirlik ve performansa odaklı arayüzler</li>
+            <li>Detaylara takıntılı, sonuç odaklı yaklaşım</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Birlikte Çalışalım</a>
+        </div>
+        <div class="about-card">
+          <div class="card-glow"></div>
+          <div class="card-content">
+            <div class="card-row">
+              <span class="card-key">Konum</span>
+              <span class="card-val">Uşak, Türkiye</span>
+            </div>
+            <div class="card-row">
+              <span class="card-key">Eğitim</span>
+              <span class="card-val">Uşak Üniversitesi</span>
+            </div>
+            <div class="card-row">
+              <span class="card-key">Uzmanlık</span>
+              <span class="card-val">Web & UI Geliştirme</span>
+            </div>
+            <div class="card-row">
+              <span class="card-key">Durum</span>
+              <span class="card-val"><span class="dot-online"></span> Müsait</span>
+            </div>
+            <div class="card-row">
+              <span class="card-key">E-posta</span>
+              <a class="card-val link" href="mailto:230602261@ogr.usak.edu.tr">230602261@ogr.usak.edu.tr</a>
+            </div>
+            <div class="card-row">
+              <span class="card-key">GitHub</span>
+              <a class="card-val link" href="https://github.com/websofft" target="_blank" rel="noopener">@websofft</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <span class="eyebrow">Yetenekler</span>
+        <h2 class="section-title">Kullandığım <span class="grad">teknolojiler</span></h2>
+        <div class="skills-grid">
+          <div class="skill"><span class="skill-icon">{ }</span><span>HTML5</span></div>
+          <div class="skill"><span class="skill-icon">#</span><span>CSS3</span></div>
+          <div class="skill"><span class="skill-icon">JS</span><span>JavaScript</span></div>
+          <div class="skill"><span class="skill-icon">TS</span><span>TypeScript</span></div>
+          <div class="skill"><span class="skill-icon">⚛</span><span>React</span></div>
+          <div class="skill"><span class="skill-icon">▲</span><span>Next.js</span></div>
+          <div class="skill"><span class="skill-icon">🐘</span><span>PHP</span></div>
+          <div class="skill"><span class="skill-icon">🐍</span><span>Python</span></div>
+          <div class="skill"><span class="skill-icon">⌥</span><span>Node.js</span></div>
+          <div class="skill"><span class="skill-icon">⚡</span><span>Tailwind</span></div>
+          <div class="skill"><span class="skill-icon">◈</span><span>SQL</span></div>
+          <div class="skill"><span class="skill-icon">⎇</span><span>Git</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <span class="eyebrow">Projeler</span>
+        <h2 class="section-title">Üzerinde çalıştığım <span class="grad">işlerden</span> bazıları</h2>
+        <div class="projects">
+          <a href="https://github.com/websofft/song-finder-singlepage-magic" target="_blank" rel="noopener" class="project">
+            <div class="project-tag">TypeScript</div>
+            <h3>Song Finder</h3>
+            <p>Tek sayfa müzik arama deneyimi sunan modern bir uygulama.</p>
+            <span class="project-link">Detay <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="https://github.com/websofft/tituweb-admin-panel-kit" target="_blank" rel="noopener" class="project">
+            <div class="project-tag">UI Kit</div>
+            <h3>Admin Panel Kit</h3>
+            <p>Yönetim panelleri için yeniden kullanılabilir bileşen seti.</p>
+            <span class="project-link">Detay <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="https://github.com/websofft/kod1" target="_blank" rel="noopener" class="project">
+            <div class="project-tag">JavaScript</div>
+            <h3>Kod1</h3>
+            <p>JavaScript ile geliştirilmiş, üzerinde denemeler yaptığım proje.</p>
+            <span class="project-link">Detay <span aria-hidden="true">→</span></span>
+          </a>
+          <a href="https://github.com/websofft/all-my-projects" target="_blank" rel="noopener" class="project">
+            <div class="project-tag">Koleksiyon</div>
+            <h3>All My Projects</h3>
+            <p>Küçük açık kaynak projelerimden oluşan derleme.</p>
+            <span class="project-link">Detay <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact-card">
+        <div class="contact-text">
+          <span class="eyebrow">İletişim</span>
+          <h2 class="section-title">Bir <span class="grad">fikriniz</span> mi var? Konuşalım.</h2>
+          <p class="lead">
+            Yeni projelere ve iş birliklerine her zaman açığım. Aşağıdaki kanallardan bana ulaşabilirsiniz.
+          </p>
+          <div class="contact-actions">
+            <a href="mailto:230602261@ogr.usak.edu.tr" class="btn btn-primary">E-posta Gönder</a>
+            <a href="https://github.com/websofft" target="_blank" rel="noopener" class="btn btn-ghost">GitHub'da Takip Et</a>
+          </div>
+        </div>
+        <div class="contact-meta">
+          <div>
+            <span class="card-key">E-posta</span>
+            <a class="card-val link" href="mailto:230602261@ogr.usak.edu.tr">230602261@ogr.usak.edu.tr</a>
+          </div>
+          <div>
+            <span class="card-key">GitHub</span>
+            <a class="card-val link" href="https://github.com/websofft" target="_blank" rel="noopener">github.com/websofft</a>
+          </div>
+          <div>
+            <span class="card-key">Konum</span>
+            <span class="card-val">Uşak, Türkiye</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Fahrettin. Tüm hakları saklıdır.</span>
+      <span class="footer-made">Tasarlandı &amp; geliştirildi <span class="heart">●</span> Türkiye</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
